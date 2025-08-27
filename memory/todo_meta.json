@@ -1,0 +1,34 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Análizar y organizar recursos existentes",
+        "details": "Revisar archivos HTML existentes, imágenes, videos y logo para entender la marca y diseño actual de iAdmi. Organizar todos los recursos en la estructura de trabajo.",
+        "status": "completed",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Desarrollar la plataforma completa de administración inmobiliaria inteligente iAdmi",
+        "details": "Construir la aplicación completa con React/Next.js y Supabase backend que incluya:\n\n**NAVEGACIÓN:**\n- Menú fijo superior: Administración Inteligente | Renta Flexible | Venta Asequible\n- Menú hamburguesa (3 líneas) a la derecha con: Herramientas | Manifiesto | Comunidad\n\n**SECCIONES PRINCIPALES:**\n\n1) **Hero Section** - Digital y moderno anti-gentrificación\n\n2) **Módulos de servicios** (domótica, seguridad, legal, contable, concierge)\n\n3) **HERRAMIENTA DE ADMINISTRACIÓN INTELIGENTE** (NUEVA FUNCIONALIDAD):\n   - Formulario para recolectar datos de propietarios/hosts de Airbnb\n   - Generación de base de datos (Supabase/Google Sheets)\n   - Generador de QR personalizado para cada espacio\n   - Integración con ChatGPT para huéspedes\n   - Incluir: indicaciones, prompts, contactos emergencia, atención clientes, calendarios eventos, recomendaciones turísticas/deportivas\n\n4) **CALCULADORA DE ESPACIOS FLEXIBLES** (con lógica existente del PDF)\n\n5) **CALCULADORA DE VENTA ASEQUIBLE** (al final):\n   - Extraer funcionalidad de iadmi.com (pendiente detalles del usuario)\n   - Slider de proyectos inmobiliarios premium en zonas top de México\n   - Departamentos de lujo en CDMX, Guadalajara, Monterrey, etc.\n\n6) **Dashboard de gestión** con autenticación\n\n**DISEÑO:**\n- Estética dorado/negro con elementos isométricos\n- Responsive design\n- Animaciones futuristas y efectos de glow",
+        "status": "completed",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "Generar assets visuales adicionales si es necesario",
+        "details": "Crear imágenes adicionales para servicios específicos como domótica, seguridad, etc. si los recursos existentes no son suficientes para la plataforma completa.",
+        "status": "pending",
+        "priority": "medium"
+      },
+      "4": {
+        "id": "4",
+        "content": "Desplegar la plataforma",
+        "details": "Hacer el deploy de la aplicación completa y proporcionar URL pública funcional.",
+        "status": "completed",
+        "priority": "high"
+      }
+    }
+  }
+}

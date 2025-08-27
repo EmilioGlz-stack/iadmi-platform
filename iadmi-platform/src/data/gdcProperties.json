@@ -1,0 +1,164 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "The Park",
+      "price": 2750000,
+      "location": "Roma Norte",
+      "coordinates": {
+        "lat": 19.4150,
+        "lng": -99.1690
+      },
+      "features": [
+        "2 recámaras",
+        "2 baños completos",
+        "Balcón privado",
+        "Gimnasio",
+        "Terraza común",
+        "Seguridad 24h"
+      ],
+      "description": "Desarrollo moderno en el corazón de Roma Norte, diseñado para el estilo de vida urbano contemporáneo.",
+      "amenities": [
+        "Gimnasio equipado",
+        "Roof garden",
+        "Coworking space",
+        "Pet friendly",
+        "Biciestacionamiento"
+      ],
+      "nearby": [
+        "Parque México (5 min)",
+        "Álvaro Obregón (3 min)",
+        "Restaurantes de primer nivel",
+        "Galerías de arte"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Casa Roma 269",
+      "price": 3227220,
+      "location": "Roma Sur",
+      "coordinates": {
+        "lat": 19.4067,
+        "lng": -99.1636
+      },
+      "features": [
+        "3 recámaras",
+        "2.5 baños",
+        "Terraza privada",
+        "Estacionamiento",
+        "Cocina integral",
+        "Área de lavado"
+      ],
+      "description": "Elegante residencia con diseño contemporáneo en el vibrante barrio de Roma Sur.",
+      "amenities": [
+        "Terraza en azotea",
+        "Estacionamiento techado",
+        "Área común",
+        "Jardín vertical",
+        "Sistema de seguridad"
+      ],
+      "nearby": [
+        "Parque de los Venados (8 min)",
+        "Centro Médico (10 min)",
+        "Mercado Medellín (6 min)",
+        "Transporte público"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Casa Santa María",
+      "price": 2775000,
+      "location": "Coyoacán",
+      "coordinates": {
+        "lat": 19.3467,
+        "lng": -99.1618
+      },
+      "features": [
+        "2 recámaras amplias",
+        "2 baños completos",
+        "Jardín privado",
+        "Seguridad 24h",
+        "Cocina equipada",
+        "Sala de estar"
+      ],
+      "description": "Hogar acogedor en la zona histórica de Coyoacán, combinando tradición y modernidad.",
+      "amenities": [
+        "Jardín comunitario",
+        "Área de juegos infantiles",
+        "Salón de eventos",
+        "Vigilancia privada",
+        "Áreas verdes"
+      ],
+      "nearby": [
+        "Centro Histórico Coyoacán (5 min)",
+        "Casa Azul - Museo Frida Kahlo (7 min)",
+        "Viveros de Coyoacán (10 min)",
+        "Universidad UNAM (15 min)"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Vía Insurgentes",
+      "price": 2803504,
+      "location": "San Ángel",
+      "coordinates": {
+        "lat": 19.3459,
+        "lng": -99.1890
+      },
+      "features": [
+        "2 recámaras",
+        "2 baños",
+        "Roof Garden",
+        "Alberca",
+        "Estacionamiento",
+        "Balcón"
+      ],
+      "description": "Moderno desarrollo con amenidades completas en la exclusiva zona de San Ángel.",
+      "amenities": [
+        "Alberca infinity",
+        "Gimnasio completo",
+        "Roof garden panorámico",
+        "Spa y sauna",
+        "Concierge"
+      ],
+      "nearby": [
+        "Plaza San Jacinto (8 min)",
+        "Museo Casa Estudio Diego Rivera (5 min)",
+        "Insurgentes Sur (2 min)",
+        "Centro Comercial Perisur (12 min)"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Casa Escandón",
+      "price": 2878500,
+      "location": "Escandón",
+      "coordinates": {
+        "lat": 19.3906,
+        "lng": -99.1819
+      },
+      "features": [
+        "3 recámaras",
+        "2.5 baños",
+        "Terraza",
+        "Cocina integral",
+        "Área de TV",
+        "Cuarto de lavado"
+      ],
+      "description": "Espacios amplios con acabados de calidad en el emergente barrio de Escandón.",
+      "amenities": [
+        "Terraza común",
+        "Área de BBQ",
+        "Gym boutique",
+        "Coworking",
+        "Pet área"
+      ],
+      "nearby": [
+        "Parque Hundido (12 min)",
+        "Avenida Patriotismo (5 min)",
+        "Centro comercial (8 min)",
+        "Metrobús Poliforum (10 min)"
+      ]
+    }
+  ]
+}
